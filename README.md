@@ -40,7 +40,7 @@ Requires Node 18.11+ and a MongoDB database, either local or a free [MongoDB Atl
 
 ```bash
 git clone https://github.com/Saurabh20-05/Coy-SDE-Intern-Assignment-Task-B
-cd coy-discover
+cd Coy-SDE-Intern-Assignment-Task-B
 
 # 1. install root, server and client dependencies
 npm run install:all
