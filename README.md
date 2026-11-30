@@ -7,6 +7,7 @@ A swipe-based **Discover** tab for Coy, built as a standalone app. The tab bar h
 > The UI styling is an unofficial recreation inspired by Coy, made for this assignment. It does not use Coy's official logo files or other assets.
 
 <!-- Add screenshots here, e.g. ![Discover](docs/discover.png) -->
+
 <img width="585" height="898" alt="AnimationCOYREADME" src="https://github.com/user-attachments/assets/da7486dc-e32c-4d4d-90ef-10a31a00a825" />
 
 
