@@ -39,17 +39,25 @@ A swipe-based **Discover** tab for Coy, built as a standalone app. The tab bar h
 Requires Node 18.11+ and a MongoDB database, either local or a free [MongoDB Atlas](https://www.mongodb.com/atlas) cluster.
 
 ```bash
-npm run install:all                    # installs root, server and client dependencies
-cp server/.env.example server/.env     # then set MONGODB_URI (see below)
-npm run dev                            # API on :5000, web app on :5173
+git clone <your-repo-url>
+cd coy-discover
+
+# 1. install root, server and client dependencies
+npm run install:all
+
+# 2. create the server config, then set MONGODB_URI inside it
+cp server/.env.example server/.env
+
+# 3. start the API (:5000) and the web app (:5173)
+npm run dev
 ```
 
 Open http://localhost:5173.
 
-`server/.env`:
-
-```
-MONGODB_URI=mongodb://127.0.0.1:27017/coy-discover   # or your Atlas connection string
+```bash
+# server/.env
+MONGODB_URI=mongodb://127.0.0.1:27017/coy-discover
+# or use your Atlas connection string instead
 PORT=5000
 ```
 
@@ -88,11 +96,28 @@ Likes stay hidden until both people have liked each other.
 
 ## Project layout
 
+```text
+server/src/
+  index.js  routes.js  models.js  seed.js
+client/src/
+  App.jsx  api.js  styles.css
+  components/
+    Discover.jsx  SwipeCard.jsx
+    MatchModal.jsx  Matches.jsx
 ```
-server/src   index.js · routes.js · models.js · seed.js
-client/src   App.jsx · api.js · styles.css
-             components/  Discover · SwipeCard · MatchModal · Matches
-```
+
+## Demo tips
+
+- 10 profiles have already liked you. Swipe right on everyone (or use ♥ / →) and you'll get 10 matches.
+- Reload any time: swipes and matches persist.
+- When the stack is empty, **Reset demo data** lets you start over.
+
+## Notes and trade-offs
+
+- One logged-in user and no auth, as specified. The user is the record with `isMe: true`.
+- `/feed` returns all unseen profiles in one response, which is fine for 31 profiles. With more data I'd paginate.
+- The UI saves swipes optimistically, and the server is the source of truth.
+- Avatars load from DiceBear's CDN. In production I'd host them myself.
 
 ## Troubleshooting
 
