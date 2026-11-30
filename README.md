@@ -8,6 +8,8 @@ A swipe-based **Discover** tab for Coy, built as a standalone app. The tab bar h
 
 <!-- Add screenshots here, e.g. ![Discover](docs/discover.png) -->
 
+Here's a quick preview of the Discover experience:
+<br />
 <img width="585" height="898" alt="AnimationCOYREADME" src="https://github.com/user-attachments/assets/da7486dc-e32c-4d4d-90ef-10a31a00a825" />
 
 
