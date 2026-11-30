@@ -97,13 +97,22 @@ Likes stay hidden until both people have liked each other.
 ## Project layout
 
 ```text
-server/src/
-  index.js  routes.js  models.js  seed.js
-client/src/
-  App.jsx  api.js  styles.css
-  components/
-    Discover.jsx  SwipeCard.jsx
-    MatchModal.jsx  Matches.jsx
+├── server/
+│   └── src/
+│       ├── index.js              # Server entry point and middleware setup
+│       ├── routes.js             # API routes for profiles, swipes, and matches
+│       ├── models.js             # Database schemas and data models
+│       └── seed.js               # Script to populate sample profile data
+└── client/
+    └── src/
+        ├── App.jsx               # Main application component and state
+        ├── api.js                # Frontend API request helpers
+        ├── styles.css            # Global styles and layout rules
+        └── components/
+            ├── Discover.jsx      # Main discovery feed and card stack
+            ├── SwipeCard.jsx     # Interactive swipeable profile card
+            ├── MatchModal.jsx    # Notification modal for mutual matches
+            └── Matches.jsx       # List view of matched profiles
 ```
 
 ## Demo tips
