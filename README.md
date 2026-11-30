@@ -39,7 +39,7 @@ A swipe-based **Discover** tab for Coy, built as a standalone app. The tab bar h
 Requires Node 18.11+ and a MongoDB database, either local or a free [MongoDB Atlas](https://www.mongodb.com/atlas) cluster.
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Saurabh20-05/Coy-SDE-Intern-Assignment-Task-B
 cd coy-discover
 
 # 1. install root, server and client dependencies
